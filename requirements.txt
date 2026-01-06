@@ -1,0 +1,6 @@
+pandas - Data Visualization
+numpy - Numerical computations
+matplotlib - Visualization
+yfinance - Market data
+
+I used yfinance to source historical market data, pandas for time-series data manipulation, NumPy for efficient numerical computations, and Matplotlib to visualize strategy performance and risk.
